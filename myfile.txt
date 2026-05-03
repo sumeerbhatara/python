@@ -1,0 +1,5 @@
+import numpy as np
+
+txseq = np.array([11, 12, 9, 15, 8, 7, 6, 5, 4, 3, 2, 1, 0])
+for k in np.arange(0, txseq.shape[0]):
+    print('BLOCKCFG {0:2d}, 0x{1:04x}, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0'.format(k, (1 << txseq[k])))
